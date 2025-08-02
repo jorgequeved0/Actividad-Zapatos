@@ -1,0 +1,154 @@
+.zapato-nike {
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        background-color:rgb(255, 255, 255);
+        margin-top: 50px;
+        margin-left: 500px;
+    }
+
+    .afiche-nike {
+        width: 350px;
+        background-color: white;
+        border-radius: 25px;
+        box-shadow: 0px 4px 10px rgb(182, 182, 182);
+    }
+
+    .Imagen-Afiche-Nike {
+        border-top-left-radius: 25px;
+        border-top-right-radius: 25px;
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .contenido-nike {
+        padding: 25px;
+    }
+
+    .titulo-nike {
+        color: rgb(13, 57, 180);
+        margin-bottom: 10px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+
+    .descripcion-nike {
+        color: grey;
+        margin-bottom: 15px;
+    }
+
+    .divisor-nike {
+        margin-bottom: 15px;
+        border: solid rgb(238, 214, 4) 2px;
+    }
+
+    .precio-nike {
+        color: rgb(13, 57, 180);
+        margin-bottom: 20px;
+        font-size: 25px;
+        font-family: Arial, Helvetica, sans-serif;
+        
+    }
+
+    .precio-nike span {
+        color: rgb(223, 223, 23);
+        margin-right: 10px;
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    }
+
+    .boton-nike {
+        background-color: rgb(13, 57, 180);
+        color: white;
+        padding: 13px;
+        padding-left: 3ex;
+        padding-right: 3ex;
+        border-radius: 30px;
+        font-size: 15px;
+        font-family: Arial, Helvetica, sans-serif;
+        cursor: pointer;
+    }
+
+}
+
+.zapato-adidas {
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        background-color:rgb(255, 255, 255);
+        margin-top: 50px;
+        margin-left: 500px;
+    }
+
+    .afiche-adidas {
+        width: 350px;
+        background-color: white;
+        border-radius: 25px;
+        box-shadow: 0px 4px 10px rgb(182, 182, 182);
+    }
+
+    .Imagen-Afiche-Adidas {
+        border-top-left-radius: 25px;
+        border-top-right-radius: 25px;
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .contenido-adidas {
+        padding: 25px;
+    }
+
+    .titulo-adidas {
+        color: rgb(13, 57, 180);
+        margin-bottom: 10px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+
+    .descripcion-adidas {
+        color: grey;
+        margin-bottom: 15px;
+    }
+
+    .divisor-adidas {
+        margin-bottom: 15px;
+        border: solid rgb(238, 214, 4) 2px;
+    }
+
+    .precio-adidas {
+        color: rgb(13, 57, 180);
+        margin-bottom: 20px;
+        font-size: 25px;
+        font-family: Arial, Helvetica, sans-serif;
+        
+    }
+
+    .precio-adidas span {
+        color: rgb(223, 223, 23);
+        margin-right: 10px;
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    }
+
+    .boton-adidas {
+        background-color: rgb(13, 57, 180);
+        color: white;
+        padding: 13px;
+        padding-left: 3ex;
+        padding-right: 3ex;
+        border-radius: 30px;
+        font-size: 15px;
+        font-family: Arial, Helvetica, sans-serif;
+        cursor: pointer;
+    }
+
+}
+
